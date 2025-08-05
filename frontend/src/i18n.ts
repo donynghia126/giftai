@@ -10,7 +10,7 @@ const resources = {
 
 i18n.use(initReactI18next).init({
   resources,
-  lng: "ja", // Default tiếng Nhật
+  lng: "ja", // デフォルトは日本語
   interpolation: { escapeValue: false },
 });
 

@@ -23,7 +23,7 @@ class AiController < ApplicationController
 
     prompt = {
       contents: [
-        { role: 'user', parts: [{ text: "おすすめギフト: 年齢#{params[:age]}, 性別#{params[:gender]}, 関係#{params[:relationship]}, 趣味#{params[:hobby]}, 予算#{params[:budget]}¥, 機会#{params[:occasion]}. 日本語で提案してください。提案は5つ以下にし、各ギフトに簡単な説明を追加。" }] }
+        { role: 'user', parts: [{ text: "おすすめギフト: 年齢#{params[:age]}, 性別#{params[:gender]}, 関係#{params[:relationship]}, 趣味#{params[:hobby]}, 予算#{params[:budget]}¥, 機会#{params[:occasion]}. 日本語で提案してください。提案は5つ以下にし、各ギフトに簡単な説明と、Amazon.co.jpでその商品を購入するための実際の検索URLを追加してください。URLは「https://www.amazon.co.jp/s?k=商品名」の形式にしてください。" }] }
       ]
     }
 

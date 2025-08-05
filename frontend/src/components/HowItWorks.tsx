@@ -2,58 +2,57 @@ export default function HowItWorks() {
   const steps = [
     {
       step: "01",
-      title: "Nhập thông tin",
-      description:
-        "Cung cấp thông tin về người nhận: tuổi, giới tính, sở thích, mối quan hệ và ngân sách của bạn",
+      title: "情報入力",
+      description: "受取人の情報を提供：年齢、性別、趣味、関係性、予算",
       icon: "📝",
       details: [
-        "Tuổi và giới tính",
-        "Sở thích & tính cách",
-        "Mối quan hệ với bạn",
-        "Ngân sách dự kiến",
-        "Dịp đặc biệt",
+        "年齢と性別",
+        "趣味・性格",
+        "あなたとの関係性",
+        "予想予算",
+        "特別な機会",
       ],
     },
     {
       step: "02",
-      title: "AI phân tích",
+      title: "AI分析",
       description:
-        "Hệ thống AI thông minh phân tích hàng nghìn sản phẩm và xu hướng để tìm ra gợi ý phù hợp nhất",
+        "賢いAIシステムが数千の商品とトレンドを分析し、最適な提案を見つけます",
       icon: "🤖",
       details: [
-        "Phân tích tâm lý học",
-        "So sánh xu hướng",
-        "Đối chiếu ngân sách",
-        "Lọc theo dịp",
-        "Tính toán độ phù hợp",
+        "心理学分析",
+        "トレンド比較",
+        "予算照会",
+        "機会別フィルタリング",
+        "適合度計算",
       ],
     },
     {
       step: "03",
-      title: "Nhận gợi ý",
+      title: "提案受取",
       description:
-        "Nhận danh sách những món quà được AI chọn lọc kèm lý do tại sao chúng phù hợp với người nhận",
+        "AIが厳選したギフトリストと、なぜそれが受取人に適しているかの理由を受け取ります",
       icon: "🎁",
       details: [
-        "Gợi ý cá nhân hóa",
-        "Giải thích lý do",
-        "Nhiều lựa chọn",
-        "Đường link mua hàng",
-        "Đánh giá độ phù hợp",
+        "パーソナライズ提案",
+        "理由説明",
+        "多様な選択肢",
+        "購入リンク",
+        "適合度評価",
       ],
     },
     {
       step: "04",
-      title: "Dịch vụ thêm",
+      title: "追加サービス",
       description:
-        "Chọn thêm dịch vụ gói quà đẹp, viết thiệp tay, giao hàng nhanh để tạo nên bất ngờ hoàn hảo",
+        "美しいギフト包装、手書きカード、急行配送などの追加サービスを選んで完璧なサプライズを作ります",
       icon: "✨",
       details: [
-        "Gói quà cao cấp",
-        "Thiệp viết tay",
-        "Giao hàng nhanh",
-        "Chọn thời gian giao",
-        "Dịch vụ bất ngờ",
+        "高級ギフト包装",
+        "手書きカード",
+        "急行配送",
+        "配送時間選択",
+        "サプライズサービス",
       ],
     },
   ];
@@ -64,11 +63,10 @@ export default function HowItWorks() {
         {/* Header */}
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold mb-4 text-[#001f3f]">
-            ⚙️ GiftAI hoạt động như thế nào?
+            ⚙️ GiftAIはどのように動作しますか？
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            Từ thông tin đơn giản đến món quà hoàn hảo - chỉ trong 4 bước đơn
-            giản
+            簡単な情報から完璧なギフトまで - たった4つの簡単なステップで
           </p>
         </div>
 
@@ -98,7 +96,7 @@ export default function HowItWorks() {
                 {/* Details */}
                 <div className="bg-gradient-to-br from-[#FFD700]/10 to-[#FFA500]/10 rounded-2xl p-6">
                   <h4 className="font-semibold text-[#001f3f] mb-4">
-                    Chi tiết bước {step.step}:
+                    ステップ{step.step}の詳細：
                   </h4>
                   <ul className="grid grid-cols-1 md:grid-cols-2 gap-2">
                     {step.details.map((detail, detailIndex) => (
@@ -141,9 +139,11 @@ export default function HowItWorks() {
         {/* Benefits */}
         <div className="mt-20 bg-gradient-to-r from-[#001f3f] to-[#003366] rounded-3xl p-8 text-white">
           <div className="text-center mb-12">
-            <h3 className="text-2xl font-bold mb-4">🏆 Tại sao chọn GiftAI?</h3>
+            <h3 className="text-2xl font-bold mb-4">
+              🏆 なぜGiftAIを選ぶのか？
+            </h3>
             <p className="text-gray-200">
-              Những lợi ích vượt trội khi sử dụng dịch vụ của chúng tôi
+              私たちのサービスを利用する優れたメリット
             </p>
           </div>
 
@@ -152,9 +152,9 @@ export default function HowItWorks() {
               <div className="w-16 h-16 bg-[#FFD700] rounded-full flex items-center justify-center text-2xl mx-auto mb-4">
                 ⚡
               </div>
-              <h4 className="font-bold mb-2">Siêu nhanh</h4>
+              <h4 className="font-bold mb-2">超高速</h4>
               <p className="text-gray-200 text-sm">
-                Chỉ 60 giây để có được gợi ý quà hoàn hảo
+                わずか60秒で完璧なギフト提案を獲得
               </p>
             </div>
 
@@ -162,9 +162,9 @@ export default function HowItWorks() {
               <div className="w-16 h-16 bg-[#FFD700] rounded-full flex items-center justify-center text-2xl mx-auto mb-4">
                 🧠
               </div>
-              <h4 className="font-bold mb-2">Thông minh</h4>
+              <h4 className="font-bold mb-2">インテリジェント</h4>
               <p className="text-gray-200 text-sm">
-                AI phân tích tâm lý và xu hướng để gợi ý chính xác
+                AIが心理学とトレンドを分析して正確な提案を行います
               </p>
             </div>
 
@@ -172,9 +172,9 @@ export default function HowItWorks() {
               <div className="w-16 h-16 bg-[#FFD700] rounded-full flex items-center justify-center text-2xl mx-auto mb-4">
                 💝
               </div>
-              <h4 className="font-bold mb-2">Cá nhân hóa</h4>
+              <h4 className="font-bold mb-2">パーソナライズ</h4>
               <p className="text-gray-200 text-sm">
-                Mỗi gợi ý đều được tùy chỉnh riêng cho từng người
+                各提案は個人別にカスタマイズされます
               </p>
             </div>
           </div>
@@ -183,11 +183,14 @@ export default function HowItWorks() {
         {/* CTA */}
         <div className="text-center mt-12">
           <h3 className="text-2xl font-bold mb-4 text-[#001f3f]">
-            Sẵn sàng tìm món quà hoàn hảo?
+            完璧なギフトを見つける準備はできましたか？
           </h3>
-          <button className="bg-gradient-to-r from-[#FFD700] to-[#FFA500] text-[#001f3f] px-8 py-4 rounded-full font-bold text-lg hover:from-[#001f3f] hover:to-[#003366] hover:text-white transition-all duration-300 transform hover:scale-105 shadow-lg">
-            🎯 Bắt đầu ngay bây giờ
-          </button>
+          <a
+            href="#gift-finder"
+            className="bg-gradient-to-r from-[#FFD700] to-[#FFA500] text-[#001f3f] px-8 py-4 rounded-full font-bold text-lg hover:from-[#001f3f] hover:to-[#003366] hover:text-white transition-all duration-300 transform hover:scale-105 shadow-lg inline-block"
+          >
+            🎯 今すぐ始める
+          </a>
         </div>
       </div>
     </section>

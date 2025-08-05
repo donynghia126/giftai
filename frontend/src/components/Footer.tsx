@@ -22,8 +22,7 @@ export default function Footer() {
               <span className="text-xl font-bold text-[#FFD700]">GiftAI</span>
             </div>
             <p className="text-gray-300 text-sm leading-relaxed mb-4">
-              Chuyên gia quà tặng cá nhân của bạn. Biến việc tặng quà từ áp lực
-              thành niềm vui.
+              あなた専用のギフトエキスパート。ギフト選びをプレッシャーから楽しさに変えます。
             </p>
             <div className="flex space-x-4">
               <a
@@ -75,14 +74,14 @@ export default function Footer() {
 
           {/* Navigation */}
           <div>
-            <h3 className="font-bold text-[#FFD700] mb-4">Navigation</h3>
+            <h3 className="font-bold text-[#FFD700] mb-4">ナビゲーション</h3>
             <ul className="space-y-2 text-sm">
               <li>
                 <a
                   href="#"
                   className="text-gray-300 hover:text-white transition-colors"
                 >
-                  Trang chủ
+                  ホーム
                 </a>
               </li>
               <li>
@@ -90,7 +89,7 @@ export default function Footer() {
                   href="#"
                   className="text-gray-300 hover:text-white transition-colors"
                 >
-                  Cách hoạt động
+                  使い方
                 </a>
               </li>
               <li>
@@ -98,7 +97,7 @@ export default function Footer() {
                   href="#"
                   className="text-gray-300 hover:text-white transition-colors"
                 >
-                  Danh mục quà
+                  ギフトカテゴリ
                 </a>
               </li>
               <li>
@@ -106,7 +105,7 @@ export default function Footer() {
                   href="#"
                   className="text-gray-300 hover:text-white transition-colors"
                 >
-                  Blog
+                  ブログ
                 </a>
               </li>
               <li>
@@ -114,7 +113,7 @@ export default function Footer() {
                   href="#"
                   className="text-gray-300 hover:text-white transition-colors"
                 >
-                  Về chúng tôi
+                  私たちについて
                 </a>
               </li>
             </ul>
@@ -122,7 +121,7 @@ export default function Footer() {
 
           {/* Support */}
           <div>
-            <h3 className="font-bold text-[#FFD700] mb-4">Hỗ trợ</h3>
+            <h3 className="font-bold text-[#FFD700] mb-4">サポート</h3>
             <ul className="space-y-2 text-sm">
               <li>
                 <a
@@ -137,7 +136,7 @@ export default function Footer() {
                   href="#"
                   className="text-gray-300 hover:text-white transition-colors"
                 >
-                  Liên hệ
+                  お問い合わせ
                 </a>
               </li>
               <li>
@@ -145,7 +144,7 @@ export default function Footer() {
                   href="#"
                   className="text-gray-300 hover:text-white transition-colors"
                 >
-                  Chính sách bảo mật
+                  プライバシーポリシー
                 </a>
               </li>
               <li>
@@ -153,7 +152,7 @@ export default function Footer() {
                   href="#"
                   className="text-gray-300 hover:text-white transition-colors"
                 >
-                  Điều khoản sử dụng
+                  利用規約
                 </a>
               </li>
               <li>
@@ -161,7 +160,7 @@ export default function Footer() {
                   href="#"
                   className="text-gray-300 hover:text-white transition-colors"
                 >
-                  Affiliate
+                  アフィリエイト
                 </a>
               </li>
             </ul>
@@ -169,7 +168,7 @@ export default function Footer() {
 
           {/* Contact */}
           <div>
-            <h3 className="font-bold text-[#FFD700] mb-4">Liên hệ</h3>
+            <h3 className="font-bold text-[#FFD700] mb-4">お問い合わせ</h3>
             <div className="space-y-3 text-sm">
               <div className="flex items-center gap-2">
                 <svg
@@ -180,7 +179,7 @@ export default function Footer() {
                   <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z" />
                   <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z" />
                 </svg>
-                <span className="text-gray-300">support@giftai.vn</span>
+                <span className="text-gray-300">support@giftai.jp</span>
               </div>
               <div className="flex items-center gap-2">
                 <svg
@@ -194,7 +193,7 @@ export default function Footer() {
                     clipRule="evenodd"
                   />
                 </svg>
-                <span className="text-gray-300">TP. Hồ Chí Minh, Việt Nam</span>
+                <span className="text-gray-300">東京、日本</span>
               </div>
               <div className="flex items-center gap-2">
                 <svg
@@ -204,7 +203,7 @@ export default function Footer() {
                 >
                   <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
                 </svg>
-                <span className="text-gray-300">+84 900 000 000</span>
+                <span className="text-gray-300">+81 90 0000 0000</span>
               </div>
             </div>
           </div>
@@ -213,11 +212,11 @@ export default function Footer() {
         {/* Bottom Bar */}
         <div className="border-t border-gray-700 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
           <p className="text-gray-400 text-sm">
-            © 2025 GiftAI. Tất cả quyền được bảo lưu.
+            © 2025 GiftAI. すべての権利が留保されています。
           </p>
           <div className="flex items-center gap-4 mt-4 md:mt-0">
             <span className="text-gray-400 text-sm">
-              Được phát triển với ❤️ tại Việt Nam
+              ❤️で日本で開発されました
             </span>
           </div>
         </div>

@@ -1,126 +1,126 @@
-# 🎁 GiftAI - Chuyên gia quà tặng cá nhân của bạn
+# 🎁 GiftAI - あなた専用のギフトエキスパート
 
-> **Biến việc tặng quà từ áp lực thành niềm vui** - Tìm món quà hoàn hảo chỉ trong 60 giây với AI
+> **ギフト選びをプレッシャーから楽しさに変える** - AI で完璧なギフトを 60 秒で見つけよう
 
-## 🎯 **Concept & Vision**
+## 🎯 **コンセプト & ビジョン**
 
-GiftAI là nền tảng AI thông minh giúp người dùng tìm kiếm quà tặng phù hợp nhất cho người thân một cách nhanh chóng, giảm bớt căng thẳng khi lựa chọn và tăng thêm ý nghĩa cho món quà.
+GiftAI は、ユーザーが大切な人に最適なギフトを素早く見つけることを支援する賢い AI プラットフォームです。選択のストレスを軽減し、ギフトにより多くの意味を与えます。
 
-### **Target Audience**
+### **ターゲットオーディエンス**
 
-- **Chính**: Nam giới 25-40 tuổi, bận rộn, sống ở thành thị
-- **Phụ**: Nhân viên văn phòng, con cái muốn tặng quà cha mẹ, bất kỳ ai cảm thấy "bí" ý tưởng
+- **メイン**: 25-40 歳の男性、忙しい、都市部在住
+- **サブ**: オフィスワーカー、両親へのギフトを贈りたい子供たち、アイデアに困っている人
 
-### **Persona Example: Anh Trần Hoàng Minh**
+### **ペルソナ例: 田中浩二さん**
 
-- Tuổi: 30, Nghề: Lập trình viên
-- Pain Point: Không biết chọn quà cho bạn gái, sợ mua sai ý
-- Gain Point: Tìm được món quà "chắc chắn" bạn gái sẽ thích trong 60 giây
+- 年齢: 30 歳、職業: プログラマー
+- 課題: 彼女へのギフト選びがわからない、間違った選択を恐れる
+- 利点: 60 秒で彼女が「確実に」喜ぶギフトを見つけられる
 
-## 🚀 **Core Features**
+## 🚀 **主要機能**
 
-### ✅ **Đã triển khai**
+### ✅ **実装済み**
 
-1. **🤖 Hệ thống gợi ý AI**
+1. **🤖 AI 提案システム**
 
-   - Tích hợp Google Gemini AI
-   - Phân tích đa chiều: tuổi, giới tính, sở thích, ngân sách, dịp
-   - Gợi ý bằng tiếng Việt với lý do cụ thể
+   - Google Gemini AI 統合
+   - 多面的分析: 年齢、性別、趣味、予算、機会
+   - 具体的な理由付きで日本語で提案
 
-2. **💳 Responsive UI/UX**
+2. **💳 レスポンシブ UI/UX**
 
-   - Mobile-first design
-   - Tông màu sang trọng: Navy Blue, Gold, Cream
-   - Hero section với CTA rõ ràng
-   - Form nhập liệu trực quan
+   - モバイルファースト設計
+   - 上品なカラートーン: ネイビーブルー、ゴールド、クリーム
+   - 明確な CTA 付きヒーローセクション
+   - 直感的な入力フォーム
 
-3. **📝 Blog Section**
+3. **📝 ブログセクション**
 
-   - Content SEO-friendly
-   - "Top 10 quà tặng...", "Tâm lý học trong việc chọn quà"
-   - Newsletter signup
+   - SEO フレンドリーなコンテンツ
+   - 「トップ 10 ギフト...」、「ギフト選びの心理学」
+   - ニュースレター登録
 
-4. **⚙️ How It Works**
-   - 4-step process visualization
-   - Trust indicators
+4. **⚙️ 使い方**
+   - 4 ステッププロセスの視覚化
+   - 信頼指標
 
-### 🔄 **Roadmap**
+### 🔄 **ロードマップ**
 
-1. **Trang chi tiết sản phẩm**: Link affiliate (Amazon, Tiki, Shopee)
-2. **Dịch vụ gia tăng**: Gói quà, thiệp tay, giao hàng nhanh
-3. **Bộ lọc nâng cao**: Tìm kiếm theo danh mục, giá cả
-4. **User accounts**: Lưu lịch sử, preferences
-5. **A/B testing**: Optimize conversion
+1. **商品詳細ページ**: アフィリエイトリンク (Amazon、楽天、Yahoo!)
+2. **付加価値サービス**: ギフト包装、手書きカード、急行配送
+3. **高度なフィルター**: カテゴリ、価格による検索
+4. **ユーザーアカウント**: 履歴、設定の保存
+5. **A/B テスト**: コンバージョン最適化
 
-## 🛠 **Tech Stack**
+## 🛠 **技術スタック**
 
-### **Frontend**
+### **フロントエンド**
 
-- **Framework**: Next.js 15.4.5 (React 19.1.0)
-- **Styling**: Tailwind CSS v4 + Custom gradients
-- **Deployment**: Vercel (planned)
-- **Port**: 3001
+- **フレームワーク**: Next.js 15.4.5 (React 19.1.0)
+- **スタイリング**: Tailwind CSS v4 + カスタムグラデーション
+- **デプロイ**: Vercel (予定)
+- **ポート**: 3001
 
-### **Backend**
+### **バックエンド**
 
-- **Framework**: Ruby on Rails 8.0.2
-- **Database**: SQLite (dev), PostgreSQL (prod planned)
-- **AI Integration**: Google Gemini AI (gemini-2.5-flash)
-- **Port**: 3000
+- **フレームワーク**: Ruby on Rails 8.0.2
+- **データベース**: SQLite (開発環境), PostgreSQL (本番環境予定)
+- **AI 統合**: Google Gemini AI (gemini-2.5-flash)
+- **ポート**: 3000
 
-### **Key Dependencies**
+### **主要依存関係**
 
 ```json
-// Frontend
+// フロントエンド
 "next": "15.4.5"
 "tailwindcss": "^4.1.11"
 "@tailwindcss/postcss": "^4"
 "axios": "^1.11.0"
 
-// Backend
+// バックエンド
 "rails": "~> 8.0.2"
 "gemini-ai": "~> 4.3.0"
 "rack-cors": true
 ```
 
-## 🎨 **Design System**
+## 🎨 **デザインシステム**
 
-### **Color Palette**
+### **カラーパレット**
 
-- Primary: `#001f3f` (Navy Blue)
-- Secondary: `#FFD700` (Gold)
-- Accent: `#FFA500` (Orange)
-- Background: `#FFFDD0` (Cream)
-- Neutral: `#F0F8FF` (Alice Blue)
+- プライマリ: `#001f3f` (ネイビーブルー)
+- セカンダリ: `#FFD700` (ゴールド)
+- アクセント: `#FFA500` (オレンジ)
+- 背景: `#FFFDD0` (クリーム)
+- ニュートラル: `#F0F8FF` (アリスブルー)
 
-### **Typography**
+### **タイポグラフィ**
 
-- Headings: Bold, gradient text effects
-- Body: Clean, readable fonts
-- CTAs: Prominent with hover effects
+- 見出し: 太字、グラデーションテキスト効果
+- 本文: クリーンで読みやすいフォント
+- CTA: ホバー効果付きの目立つボタン
 
-### **Components**
+### **コンポーネント**
 
-- Gradient buttons with hover animations
-- Card-based product display
-- Step-by-step process visualization
-- Trust badges and social proof
+- ホバーアニメーション付きグラデーションボタン
+- カードベースの商品表示
+- ステップバイステップのプロセス視覚化
+- 信頼バッジとソーシャルプルーフ
 
-## 📁 **Project Structure**
+## 📁 **プロジェクト構造**
 
 ```
 gift-ai-project/
-├── frontend/               # Next.js App
+├── frontend/               # Next.js アプリ
 │   ├── src/
 │   │   ├── app/
-│   │   │   ├── page.tsx    # Main homepage
-│   │   │   ├── layout.tsx  # Root layout
-│   │   │   └── globals.css # Tailwind styles
+│   │   │   ├── page.tsx    # メインホームページ
+│   │   │   ├── layout.tsx  # ルートレイアウト
+│   │   │   └── globals.css # Tailwindスタイル
 │   │   └── components/
-│   │       ├── Header.tsx      # Navigation
-│   │       ├── Footer.tsx      # Footer links
-│   │       ├── HowItWorks.tsx  # Process explanation
-│   │       └── BlogSection.tsx # SEO content
+│   │       ├── Header.tsx      # ナビゲーション
+│   │       ├── Footer.tsx      # フッターリンク
+│   │       ├── HowItWorks.tsx  # プロセス説明
+│   │       └── BlogSection.tsx # SEOコンテンツ
 │   ├── package.json
 │   ├── tailwind.config.js
 │   └── postcss.config.js
@@ -128,140 +128,140 @@ gift-ai-project/
 ├── backend/                # Rails API
 │   ├── app/
 │   │   ├── controllers/
-│   │   │   └── ai_controller.rb  # Gemini AI integration
+│   │   │   └── ai_controller.rb  # Gemini AI統合
 │   │   └── models/
-│   │       └── product.rb        # Product model
+│   │       └── product.rb        # 商品モデル
 │   ├── config/
 │   │   ├── routes.rb
 │   │   └── database.yml
 │   ├── Gemfile
-│   └── .env                # API keys
+│   └── .env                # APIキー
 │
 └── README.md
 ```
 
-## 🚀 **Setup & Installation**
+## 🚀 **セットアップ & インストール**
 
-### **Prerequisites**
+### **前提条件**
 
 - Node.js 18+ & Yarn
 - Ruby 3.3.6 & Rails 8.0.2
-- Google Gemini API Key
+- Google Gemini API キー
 
-### **Backend Setup**
+### **バックエンドセットアップ**
 
 ```bash
 cd backend
 bundle install
 rails db:create db:migrate db:seed
 echo "GEMINI_API_KEY=your_api_key_here" > .env
-rails s  # Runs on port 3000
+rails s  # ポート3000で実行
 ```
 
-### **Frontend Setup**
+### **フロントエンドセットアップ**
 
 ```bash
 cd frontend
 yarn install
-yarn dev --port 3001  # Runs on port 3001
+yarn dev --port 3001  # ポート3001で実行
 ```
 
-## 🔧 **Development**
+## 🔧 **開発**
 
-### **Known Issues & Solutions**
+### **既知の問題と解決策**
 
-1. **SSL Certificate Error**: Fixed with Faraday SSL config
-2. **Tailwind CSS v4**: Updated PostCSS configuration
-3. **Port Conflicts**: Backend:3000, Frontend:3001
-4. **SQLite vs PostgreSQL**: Updated queries for compatibility
+1. **SSL 証明書エラー**: Faraday SSL 設定で修正済み
+2. **Tailwind CSS v4**: PostCSS 設定を更新
+3. **ポート競合**: バックエンド:3000、フロントエンド:3001
+4. **SQLite vs PostgreSQL**: 互換性のためクエリを更新
 
-### **Environment Variables**
+### **環境変数**
 
 ```bash
-# Backend (.env)
+# バックエンド (.env)
 GEMINI_API_KEY=AIzaSy...
 SSL_CERT_FILE=path/to/cacert.pem
 
-# Frontend
+# フロントエンド
 PORT=3001
 ```
 
-## 📊 **Business Model & Monetization**
+## 📊 **ビジネスモデル & 収益化**
 
-### **Revenue Streams**
+### **収益源**
 
-1. **Affiliate Commission**: 3-8% from partner stores
-2. **Premium Services**: Gift wrapping, personal notes (₫50,000-200,000)
-3. **Subscription**: Premium AI suggestions (₫99,000/month)
-4. **Corporate**: B2B gift solutions for companies
+1. **アフィリエイト手数料**: パートナーストアから 3-8%
+2. **プレミアムサービス**: ギフト包装、パーソナルメッセージ (¥500-2,000)
+3. **サブスクリプション**: プレミアム AI 提案 (¥1,000/月)
+4. **企業向け**: 企業向け B2B ギフトソリューション
 
-### **KPIs to Track**
+### **追跡すべき KPI**
 
-- Conversion rate: Form completion → Product click
-- Affiliate revenue per user
-- User retention & engagement
-- Customer satisfaction scores
+- コンバージョン率: フォーム完成 → 商品クリック
+- ユーザーあたりのアフィリエイト収益
+- ユーザーリテンションとエンゲージメント
+- 顧客満足度スコア
 
-## 🎯 **Marketing Strategy**
+## 🎯 **マーケティング戦略**
 
-### **SEO Content**
+### **SEO コンテンツ**
 
-- "Top 10 quà tặng sinh nhật cho bạn gái"
-- "Tâm lý học trong việc chọn quà"
-- "Xu hướng quà tặng 2025"
+- "彼女の誕生日におすすめのトップ 10 ギフト"
+- "ギフト選びの心理学"
+- "2025 年ギフトトレンド"
 
-### **Paid Advertising**
+### **有料広告**
 
-- Facebook/Instagram: Targeting 25-40 male urban demographic
-- Google Ads: "quà tặng", "sinh nhật bạn gái", "valentine"
-- Influencer partnerships
+- Facebook/Instagram: 25-40 歳男性都市部ターゲティング
+- Google Ads: "ギフト", "彼女誕生日", "バレンタイン"
+- インフルエンサーパートナーシップ
 
-### **Launch Strategy**
+### **ローンチ戦略**
 
-1. Beta testing with 100 users
-2. Content marketing & SEO
-3. Social media campaigns
-4. KOL partnerships
-5. PR & media outreach
+1. 100 人のユーザーでベータテスト
+2. コンテンツマーケティング & SEO
+3. ソーシャルメディアキャンペーン
+4. KOL パートナーシップ
+5. PR & メディアアウトリーチ
 
-## 📈 **Analytics & Optimization**
+## 📈 **分析と最適化**
 
-### **Tracking Setup**
+### **トラッキング設定**
 
 - Google Analytics 4
 - Facebook Pixel
-- Conversion tracking for affiliate links
-- User behavior analysis (Hotjar planned)
+- アフィリエイトリンクのコンバージョン追跡
+- ユーザー行動分析 (Hotjar 予定)
 
-### **A/B Testing Plans**
+### **A/B テスト計画**
 
-- Hero section copy variations
-- Form field optimization
-- CTA button colors and text
-- AI suggestion presentation
+- ヒーローセクションのコピーバリエーション
+- フォームフィールド最適化
+- CTA ボタンの色とテキスト
+- AI 提案の表示方法
 
-## 🤝 **Team & Contributors**
+## 🤝 **チーム & 貢献者**
 
-- **Product Owner**: Strategy & business development
-- **Developer**: Full-stack development (Next.js + Rails)
-- **AI Integration**: Gemini API optimization
-- **Designer**: UI/UX design (planned)
+- **プロダクトオーナー**: 戦略 & ビジネス開発
+- **開発者**: フルスタック開発 (Next.js + Rails)
+- **AI 統合**: Gemini API 最適化
+- **デザイナー**: UI/UX デザイン (予定)
 
-## 📄 **License & Legal**
+## 📄 **ライセンス & 法的事項**
 
-- Privacy Policy: User data protection
-- Terms of Service: Platform usage rules
-- Affiliate Disclosures: Transparent commission structure
-- GDPR Compliance: EU user data handling
-
----
-
-**🎁 Slogan**: "GiftAI - Chuyên gia quà tặng cá nhân của bạn"
-
-**🌐 Website**: https://giftai.vn (planned)
-
-**📧 Contact**: support@giftai.vn
+- プライバシーポリシー: ユーザーデータ保護
+- 利用規約: プラットフォーム使用ルール
+- アフィリエイト開示: 透明な手数料構造
+- GDPR 準拠: EU ユーザーデータ処理
 
 ---
 
-> Built with ❤️ in Vietnam • Powered by AI • Making gift-giving joyful again
+**🎁 スローガン**: "GiftAI - あなた専用のギフトエキスパート"
+
+**🌐 ウェブサイト**: https://giftai.jp (予定)
+
+**📧 連絡先**: support@giftai.jp
+
+---
+
+> ❤️ で日本で構築 • AI によって動力 • ギフトを再び楽しくする

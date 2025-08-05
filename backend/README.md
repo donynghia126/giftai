@@ -1,24 +1,24 @@
 # README
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+この README は通常、アプリケーションを立ち上げて実行するために
+必要な手順を記述するためのものです。
 
-Things you may want to cover:
+以下の内容をカバーしたい場合があります：
 
-* Ruby version
+- Ruby のバージョン
 
-* System dependencies
+- システムの依存関係
 
-* Configuration
+- 設定
 
-* Database creation
+- データベース作成
 
-* Database initialization
+- データベース初期化
 
-* How to run the test suite
+- テストスイートの実行方法
 
-* Services (job queues, cache servers, search engines, etc.)
+- サービス（ジョブキュー、キャッシュサーバー、検索エンジンなど）
 
-* Deployment instructions
+- デプロイメント手順
 
-* ...
+- ...

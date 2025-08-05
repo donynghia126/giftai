@@ -37,29 +37,32 @@ export default function Header() {
               href="#home"
               className="text-[#001f3f] hover:text-[#FFD700] transition-colors font-medium"
             >
-              🏠 Trang chủ
+              🏠 ホーム
             </a>
             <a
               href="#how-it-works"
               className="text-[#001f3f] hover:text-[#FFD700] transition-colors font-medium"
             >
-              ⚙️ Cách hoạt động
+              ⚙️ 使い方
             </a>
             <a
               href="#blog"
               className="text-[#001f3f] hover:text-[#FFD700] transition-colors font-medium"
             >
-              📝 Blog
+              📝 ブログ
             </a>
             <a
               href="#about"
               className="text-[#001f3f] hover:text-[#FFD700] transition-colors font-medium"
             >
-              👥 Về chúng tôi
+              👥 私たちについて
             </a>
-            <button className="bg-gradient-to-r from-[#FFD700] to-[#FFA500] text-[#001f3f] px-6 py-2 rounded-full font-bold hover:from-[#001f3f] hover:to-[#003366] hover:text-white transition-all duration-300">
-              🎯 Tìm quà ngay
-            </button>
+            <a
+              href="#gift-finder"
+              className="bg-gradient-to-r from-[#FFD700] to-[#FFA500] text-[#001f3f] px-6 py-2 rounded-full font-bold hover:from-[#001f3f] hover:to-[#003366] hover:text-white transition-all duration-300"
+            >
+              🎯 今すぐギフト検索
+            </a>
           </div>
 
           {/* Mobile Menu Button */}
@@ -100,29 +103,32 @@ export default function Header() {
                 href="#home"
                 className="text-[#001f3f] hover:text-[#FFD700] transition-colors font-medium py-2"
               >
-                🏠 Trang chủ
+                🏠 ホーム
               </a>
               <a
                 href="#how-it-works"
                 className="text-[#001f3f] hover:text-[#FFD700] transition-colors font-medium py-2"
               >
-                ⚙️ Cách hoạt động
+                ⚙️ 使い方
               </a>
               <a
                 href="#blog"
                 className="text-[#001f3f] hover:text-[#FFD700] transition-colors font-medium py-2"
               >
-                📝 Blog
+                📝 ブログ
               </a>
               <a
                 href="#about"
                 className="text-[#001f3f] hover:text-[#FFD700] transition-colors font-medium py-2"
               >
-                👥 Về chúng tôi
+                👥 私たちについて
               </a>
-              <button className="bg-gradient-to-r from-[#FFD700] to-[#FFA500] text-[#001f3f] px-6 py-3 rounded-full font-bold hover:from-[#001f3f] hover:to-[#003366] hover:text-white transition-all duration-300 text-left">
-                🎯 Tìm quà ngay
-              </button>
+              <a
+                href="#gift-finder"
+                className="bg-gradient-to-r from-[#FFD700] to-[#FFA500] text-[#001f3f] px-6 py-3 rounded-full font-bold hover:from-[#001f3f] hover:to-[#003366] hover:text-white transition-all duration-300 text-left"
+              >
+                🎯 今すぐギフト検索
+              </a>
             </div>
           </div>
         )}
